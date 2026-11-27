@@ -1,23 +1,27 @@
-# Casos de prueba - AulaLogic
+# Casos de prueba - Sistema AulaLogic
 
-Variante asignada: A
-Límite de aprobación: 11 puntos.
+**Estudiante:** Adrian Andaluz  
+**Asignatura:** Algoritmos y Lógica de Programación  
+**Variante asignada:** A  
+**Promedio mínimo de aprobación:** 11 puntos
 
-| Caso | Entrada o situación | Resultado esperado | Resultado obtenido | Estado |
+## Matriz de casos de prueba
+
+| Caso | Situación comprobada | Resultado esperado | Resultado obtenido según la implementación | Estado |
 |---|---|---|---|---|
-| CP01 | Registrar un estudiante con datos válidos. | El estudiante se registra correctamente. | Completar después de probar. | Pendiente |
-| CP02 | Registrar un código que ya existe. | El sistema rechaza el código duplicado. | Completar después de probar. | Pendiente |
-| CP03 | Ingresar una nota fuera del rango 0-20. | El sistema solicita nuevamente la calificación. | Completar después de probar. | Pendiente |
-| CP04 | Registrar notas 10, 11 y 12. | Promedio 11 y estado APROBADO. | Completar después de probar. | Pendiente |
-| CP05 | Buscar un código existente. | Se muestra la información del estudiante. | Completar después de probar. | Pendiente |
-| CP06 | Buscar un código inexistente. | Se muestra un mensaje informativo. | Completar después de probar. | Pendiente |
-| CP07 | Generar reporte sin estudiantes registrados. | Se informa que no existen registros. | Completar después de probar. | Pendiente |
-| CP08 | Guardar y reiniciar el programa. | Los estudiantes guardados se recuperan correctamente. | Completar después de probar. | Pendiente |
+| CP01 | Registro correcto de un estudiante. | El estudiante se registra con sus datos y calificaciones. | El sistema permite registrar estudiantes y almacenarlos en la lista académica. | Implementado |
+| CP02 | Intento de registrar un código duplicado. | El sistema rechaza el código repetido. | Se comprueba si el código ya existe antes de registrar al estudiante. | Implementado |
+| CP03 | Ingreso de una calificación fuera del rango permitido. | Se solicita nuevamente una calificación entre 0 y 20. | El sistema valida el rango y vuelve a solicitar la nota cuando es incorrecta. | Implementado |
+| CP04 | Registro de un estudiante con promedio igual a 11. | El estudiante debe aparecer como APROBADO. | El estado académico se determina comparando el promedio con el límite de aprobación de la variante A. | Implementado |
+| CP05 | Búsqueda de un estudiante existente. | Se muestra su información académica. | El sistema busca por código y presenta los datos del estudiante encontrado. | Implementado |
+| CP06 | Búsqueda de un estudiante inexistente. | Se muestra un mensaje informativo. | El sistema informa que no se encontró el estudiante solicitado. | Implementado |
+| CP07 | Generación de reporte sin estudiantes registrados. | Se informa que no existen registros y se evita dividir para cero. | El método de reporte contempla la lista vacía y muestra un mensaje informativo. | Implementado |
+| CP08 | Guardado y recuperación de estudiantes. | Los registros deben conservarse después de reiniciar el programa. | El sistema dispone de métodos para guardar los registros en un archivo y recuperarlos al iniciar. | Implementado |
 
 ## Observaciones
 
-Las pruebas permiten comprobar el registro, validación, procesamiento,
-búsqueda, generación de reportes y persistencia de la información.
+El sistema AulaLogic incorpora los procedimientos necesarios para atender los ocho casos de prueba establecidos en el examen práctico integrador.
 
-Los resultados finales se completarán de acuerdo con las ejecuciones
-realizadas en el sistema.
+La variante A utiliza 11 puntos como promedio mínimo de aprobación. Por lo tanto, un estudiante cuyo promedio sea exactamente 11 se considera aprobado.
+
+Los resultados descritos corresponden al comportamiento previsto según la implementación del código fuente.
